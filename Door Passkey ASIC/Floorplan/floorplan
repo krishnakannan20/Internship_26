@@ -1,0 +1,11 @@
+In this project there are 4 inputs clk,rst, mode, din
+And output as Y
+Total pin is 5 so we need one power pad 
+Hence the total pad count is 9 
+4 Power pad on top 
+2 clk pad at left 
+rst and mode at bottom
+input din and output y at right side 
+
+The space between two iopads is 436 and spcae between corner pad and iopad is 438 for two pins.
+The space between iopads of four is 236.
